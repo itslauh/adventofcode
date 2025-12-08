@@ -1,4 +1,3 @@
-import fs from "fs";
 import { isEven, ReadFile, summarizeArray } from "../../helpers";
 
 type Input = { start: number; end: number };
