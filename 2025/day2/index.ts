@@ -1,4 +1,5 @@
-import { isEven, ReadFile, summarizeArray } from "../../helpers";
+import { ReadFile } from "../../helpers/file";
+import { isEven, summarizeArray } from "../../helpers/misc";
 
 type Input = { start: number; end: number };
 const input = ReadFile(__dirname + "/dataset.txt");

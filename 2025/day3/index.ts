@@ -1,5 +1,5 @@
-import { writeFile, ReadFile, summarizeArray } from "../../helpers";
-import { log } from "console";
+import { ReadFile } from "../../helpers/file";
+import { summarizeArray } from "../../helpers/misc";
 type Input = number[];
 
 const input = ReadFile(__dirname + "/dataset.txt");
