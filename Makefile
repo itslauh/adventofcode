@@ -7,3 +7,4 @@ create-%:
 	@mkdir -p $(YEAR_DIR)/day$*                # Create the folder named day<DAY>
 	@touch $(YEAR_DIR)/day$*/dataset.txt       # Create an empty dataset.txt
 	@cp bp.ts $(YEAR_DIR)/day$*/index.ts # Create and add content to index.js
+	@open https://adventofcode.com/2025/day/$*/input

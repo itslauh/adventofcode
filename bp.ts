@@ -1,11 +1,14 @@
-import { ReadFile } from "./helpers";
+import { ReadFile } from "../../helpers";
 
+type Input = any;
 const input = ReadFile(__dirname + "/dataset.txt");
-
-const data: string[] = input.split("\n");
-
-function part1(data: string[]) {}
-function part2(data: string[]) {
+const data: Input[] = input.split(",").map((e) => {
+  return {
+    // Fill in here
+  } as unknown as Input;
+});
+function part1(data: Input[]) {}
+function part2(data: Input[]) {
   return "Did not complete yet";
 }
 console.time("Part 1 Time");
