@@ -10,5 +10,5 @@ export function writeFile(dir: string, content: any) {
 }
 
 export function ReadFile(dir: string) {
-  return fs.readFileSync(dir, "utf8");
+  return fs.readFileSync(dir, "utf8").replace(/\r?\n$/, "");
 }

@@ -1,20 +1,23 @@
-import { ReadFile } from "../../helpers";
+import { run } from "../../runner/file";
+
+// Set to true to run the cases in testdata.txt instead of dataset.txt
+const TEST = true;
 
 type Input = any;
-const input = ReadFile(__dirname + "/dataset.txt");
-const data: Input[] = input.split(",").map((e) => {
-  return {
-    // Fill in here
-  } as unknown as Input;
-});
+
+// Turns the raw file text into the data both parts work with
+function parse(input: string): Input[] {
+  return input.split(",").map((e) => {
+    return {
+      // Fill in here
+    } as unknown as Input;
+  });
+}
+
 function part1(data: Input[]) {}
+
 function part2(data: Input[]) {
   return "Did not complete yet";
 }
-console.time("Part 1 Time");
-console.log("Part 1:", part1(data));
-console.timeEnd("Part 1 Time");
 
-console.time("Part 2 Time");
-console.log("Part 2:", part2(data));
-console.timeEnd("Part 2 Time");
+run(__dirname, TEST, parse, part1, part2);
